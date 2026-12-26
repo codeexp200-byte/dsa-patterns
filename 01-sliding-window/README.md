@@ -320,7 +320,7 @@ Shrinking assumes that removing a number lowers the total. Removing -4 raises it
 |---|---|
 | Fixed window, any numbers | Sliding window |
 | Variable window on a sum, no negatives | Sliding window |
-| Variable window on a sum, with negatives | Prefix sums |
+| Variable window on a sum, with negatives | [Prefix sums](../03-prefix-sums) |
 
 **A trap in fixed windows**
 
